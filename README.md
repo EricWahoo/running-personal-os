@@ -30,9 +30,9 @@ PROS can connect to the athlete's own Google account to keep database backups in
 
 Early-stage development / private validation.
 
-## Privacy
+## Privacy and terms
 
-See the [Privacy Policy](https://ericwahoo.github.io/running-personal-os/privacy.html).
+See the [Privacy Policy](https://ericwahoo.github.io/running-personal-os/privacy.html) and [Terms of Service](https://ericwahoo.github.io/running-personal-os/terms.html).
 
 ---
 
